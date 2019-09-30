@@ -2,7 +2,7 @@
 
 ****[Connect Widget](https://github.com/deltarobotone/one_smart_control_desktop/wiki/Connect-Widget)****
 
-****[Control Widget](https://github.com/deltarobotone/one_smart_control_desktop/wiki/Connect-Widget)****
+****[Control Widget](https://github.com/deltarobotone/one_smart_control_desktop/wiki/Control-Widget)****
 
 ****[Flowchart Widget](https://github.com/deltarobotone/one_smart_control_desktop/wiki/Flowchart-Widget)****
 
