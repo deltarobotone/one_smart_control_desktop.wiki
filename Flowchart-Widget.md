@@ -2,7 +2,7 @@
 
 With this tool named flowchart you can write your own robot programs save and reload it. On the top of the widget there is an information box. This box displays messages if you add some commands to the flowchart. If there are some errors like leaving the workingspace of the robot a error message appears on this information box if you want to add this position. The second and also the biggest part is flowchart itself. The main widget is a listview of all your added commands. On the buttom of this listview are the buttons with all the functions this tool provides. The functions are discribed later on this page. 
 
-[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(17).png" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(17).png)
+[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(17).png" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(17).png)
 
 ## Add Commands
 
@@ -18,7 +18,7 @@ Maybe the robot have to wait for a specific time before or after a command. With
 
 After clicking the "add time" button this dialog window appears. Now you can adjust the time with an slider and add the command to the flowchart with the "to chart button on the right.
 
-[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(22).png" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(22).png)
+[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(22).png" width="450">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(22).png)
 
 ## Flowchart controls
 
