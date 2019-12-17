@@ -43,9 +43,11 @@ To save your flowchart take the "save" button. A save dialog windows appears and
 
 ## Flowchart Example
 
-This image shows a flowchart filled with robot commands. Because of the length of some line the listview provides an slider to show the full length by shifting the view.
+This image shows a flowchart filled with robot commands. Because of the length of some line the listview provides an slider to show the full length by shifting the view. If there are some more commands added it appears a second slider vor vertical usage.
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(18).png" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(18).png)
+
+If an program is started all buttons are disabled. The "stop" button replaces the "play" button. On the fowchart itself wich is in usage is selected by the software.
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(19).png" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(19).png)
 
