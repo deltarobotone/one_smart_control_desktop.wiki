@@ -24,12 +24,12 @@ After clicking the "add time" button this dialog window appears. Now you can adj
 
 You are able to manipulate your flowchart after adding some commands. Select the command you want to manipulate and use the buttons below. For shifting the command up and down there are these to buttons availible.
 
-[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/icons/icons%20(4).png" width="50">](https://raw.githubusercontent.com/deltarobotone/image_database/master/icons/icons%20(4).png)
+[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/icons/icons%20(11).png" width="50">](https://raw.githubusercontent.com/deltarobotone/image_database/master/icons/icons%20(11).png)
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/icons/icons%20(6).png" width="50">](https://raw.githubusercontent.com/deltarobotone/image_database/master/icons/icons%20(6).png)
 
 For deleting a command you have to use this button below. Attention there is now "go back" button availible.
 
-[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/icons/icons%20(11).png" width="50">](https://raw.githubusercontent.com/deltarobotone/image_database/master/icons/icons%20(11).png)
+[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/icons/icons%20(4).png" width="50">](https://raw.githubusercontent.com/deltarobotone/image_database/master/icons/icons%20(4).png)
 
 To start the robot program you have to use the "play" button. If the robot is connected your programm starts. If the robot is not connected nothing happens. You can cancel the program by clicking the "stop" button while the program is running. This buutton appears after a program was started.
 
@@ -39,7 +39,7 @@ To start the robot program you have to use the "play" button. If the robot is co
 To save your flowchart take the "save" button. A save dialog windows appears and you are able to select a location on you device. A flowchart uses a specific format (.fc). Open it with an standard editor you can see the header and the file format. To reload it in your flowchart in One Smart Control you have to use the "load" button. 
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/icons/icons%20(10).png" width="50">](https://raw.githubusercontent.com/deltarobotone/image_database/master/icons/icons%20(10).png)
-[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/icons/icons%20(7).png" width="50">](https://raw.githubusercontent.com/deltarobotone/image_database/master/icons/icons%20(7).png)
+[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/icons/icons%20(7).png" width="40">](https://raw.githubusercontent.com/deltarobotone/image_database/master/icons/icons%20(7).png)
 
 ## Flowchart Example
 
