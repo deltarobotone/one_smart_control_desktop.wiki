@@ -43,6 +43,8 @@ To save your flowchart take the "save" button. A save dialog windows appears and
 
 ## Flowchart Example
 
+This image shows a flowchart filled with robot commands. Because of the length of some line the listview provides an slider to show the full length by shifting the view.
+
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(18).png" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(18).png)
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(19).png" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(19).png)
