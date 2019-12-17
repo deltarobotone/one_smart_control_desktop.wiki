@@ -1,6 +1,6 @@
 ## Setup the Robot
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(21).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(21).PNG)
+[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(21).png" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(21).png)
 
 ## Connect the Robot
 
