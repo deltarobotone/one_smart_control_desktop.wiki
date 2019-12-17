@@ -1,5 +1,3 @@
-# Workingspace
-
 ## The Workingspace
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(8).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(8).png)
