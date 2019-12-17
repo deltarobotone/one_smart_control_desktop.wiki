@@ -47,7 +47,7 @@ This image shows a flowchart filled with robot commands. Because of the length o
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(18).png" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(18).png)
 
-If an program is started all buttons are disabled. The "stop" button replaces the "play" button. On the fowchart itself wich is in usage is selected by the software.
+If an program is started all buttons are disabled. The "stop" button replaces the "play" button. On the fowchart itself the  command is marked wich is currently used to control the robot.
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(19).png" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(19).png)
 
