@@ -10,6 +10,8 @@ We recommend to download the official offline installer. Unzip the package and r
 
 ****[Control Widget](https://github.com/deltarobotone/one_smart_control_desktop/wiki/Control-Widget)****
 
+****[Workingspace Widget](https://github.com/deltarobotone/one_smart_control_desktop/wiki/Workingspace-Widget)****
+
 ****[Flowchart Widget](https://github.com/deltarobotone/one_smart_control_desktop/wiki/Flowchart-Widget)****
 
 # Overview and short introduction
