@@ -6,7 +6,7 @@ One Smart Control provides actually three widgets to control a connected Delta-R
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(4).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(4).png)
 
-The light widget provides basic function for light control like different colours and intensity adjustment. Other functions like fading or blinking are planned for next releases. Also this widget has an implemented "to chart" button. The setup of this widget is displayed directly in the workingspace widget.
+The light widget provides basic function for light control like different colours and intensity adjustment. Other functions like fading or blinking are planned for next releases. Also this widget has an implemented "to chart" button. 
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(5).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(5).png)
 
